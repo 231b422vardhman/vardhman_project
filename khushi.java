@@ -1,1 +1,12 @@
 // write hello world 
+public class SimpleProgram {
+    public static void main(String[] args) {
+
+        int a = 10;
+        int b = 5;
+        int sum = a + b;
+
+        System.out.println("Hello Vardhman ");
+        System.out.println("The sum of " + a + " and " + b + " is: " + sum);
+    }
+}
